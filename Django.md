@@ -1,0 +1,1 @@
+[생활코딩의 영상을 참고했습니다.](https://www.youtube.com/watch?v=pbKhn2ten9I)
